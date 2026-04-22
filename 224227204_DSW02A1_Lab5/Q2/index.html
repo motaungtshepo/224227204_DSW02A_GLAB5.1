@@ -1,0 +1,52 @@
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>African Surname Blender</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>African Surname Blender</h1>
+
+    <div class="control-group">
+        <label for="surname">Surname:</label>
+        <input type="text" id="surname" size="25" placeholder="e.g., Motaung">
+    </div>
+
+    <div class="control-group">
+        <label for="font">Font:</label>
+        <select id="font">
+            <option>Arial</option>
+            <option>Verdana</option>
+            <option>Times New Roman</option>
+            <option>Comic Sans MS</option>
+        </select>
+    </div>
+
+    <div class="control-group">
+        <span>Position:</span>
+        <label>
+            <input type="radio" name="pos" value="seq" checked> Sequential
+        </label>
+        <label>
+            <input type="radio" name="pos" value="rand"> Random
+        </label>
+        <label>
+            <input type="radio" name="pos" value="rev"> Reverse
+        </label>
+    </div>
+   
+    <div>
+        <label>Go </label>
+        <button id="blendBtn">Blend Now</button>
+    </div>
+
+    <div id="output"></div>
+    
+    <script src="main.js" defer></script>
+    
+</body>
+</html>
